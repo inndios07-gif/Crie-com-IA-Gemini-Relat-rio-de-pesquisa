@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tendências: E-Books de Saúde Digital (2025–2026)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 380px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 340px;
+            }
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <nav class="sticky top-0 z-50 bg-indigo-900/95 backdrop-blur-sm text-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-14">
+                <span class="font-bold text-sm sm:text-base tracking-wide truncate">
+                    &#128218; Saúde Digital &amp; E-Books 2026
+                </span>
+                <div class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="#mercado" class="hover:text-cyan-300 transition">Mercado</a>
+                    <a href="#publico" class="hover:text-cyan-300 transition">Público</a>
+                    <a href="#regulacao" class="hover:text-cyan-300 transition">Regulação B2B</a>
+                    <a href="#precos" class="hover:text-cyan-300 transition">Preços</a>
+                    <a href="#estrategia" class="hover:text-cyan-300 transition">Estratégia</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-gradient-to-br from-indigo-900 via-blue-800 to-cyan-700 text-white py-14 px-4 sm:px-6 lg:px-8 shadow-lg">
+        <div class="max-w-7xl mx-auto text-center">
+            <span class="inline-block bg-amber-400 text-indigo-950 font-bold text-xs uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+                Análise de Tendências &bull; Brasil 2025–2026
+            </span>
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
+                Ansiedade, Autoestima e Relações com as Redes Sociais
+            </h1>
+            <p class="text-cyan-100 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
+                O mercado editorial brasileiro atravessa uma expansão acelerada em modelos digitais recorrentes, impulsionada pela fadiga algorítmica e por novos marcos legais em empresas e escolas.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-14">
+
+        <section id="kpis">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-xl shadow-md p-6 border-t-4 border-indigo-600 hover:shadow-lg transition">
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Assinaturas de E-books</p>
+                    <p class="text-4xl font-extrabold text-indigo-700">+63%</p>
+                    <p class="text-sm text-slate-600 mt-2">Crescimento anual em 2025 no Brasil (CBL/SNEL/Nielsen).</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-md p-6 border-t-4 border-cyan-500 hover:shadow-lg transition">
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Bibliotecas Digitais</p>
+                    <p class="text-4xl font-extrabold text-cyan-600">+24%</p>
+                    <p class="text-sm text-slate-600 mt-2">Alta no faturamento às editoras (~R$ 225 milhões em 2025).</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-md p-6 border-t-4 border-amber-500 hover:shadow-lg transition">
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Leitura Digital</p>
+                    <p class="text-4xl font-extrabold text-amber-600">49%</p>
+                    <p class="text-sm text-slate-600 mt-2">Alcance da população brasileira em 2026 (Nielsen/Skeelo).</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-md p-6 border-t-4 border-rose-500 hover:shadow-lg transition">
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Afastamentos Mentais</p>
+                    <p class="text-4xl font-extrabold text-rose-600">546 mil</p>
+                    <p class="text-sm text-slate-600 mt-2">Benefícios por incapacidade concedidos em 2025 (TST).</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="mercado" class="space-y-6">
+            <div class="border-l-4 border-indigo-600 pl-4">
+                <h2 class="text-2xl sm:text-3xl font-bold text-indigo-950">1. Dinâmica do Mercado Editorial e Digital</h2>
+                <p class="text-slate-600 mt-2 max-w-4xl">
+                    Enquanto o setor editorial brasileiro cresceu 7,7% nominalmente em 2025 (R$ 4,5 bilhões no mercado privado), os formatos digitais recorrentes lideraram a expansão com folga. A convergência para leitura antes de dormir e o avanço dos audiolivros apontam para formatos híbridos de alto valor percebido.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6 flex flex-col">
+                    <h3 class="text-lg font-bold text-slate-800 mb-1">Crescimento por Segmento (Brasil, 2025)</h3>
+                    <p class="text-xs text-slate-500 mb-4">Variação percentual anual segundo CBL/SNEL/Nielsen BookData.</p>
+                    <div class="chart-container flex-grow">
+                        <canvas id="growthChart"></canvas>
+                    </div>
+                    <p class="text-sm text-slate-600 mt-4 bg-indigo-50 p-3 rounded-lg">
+                        <strong>Insight:</strong> O modelo de assinaturas de e-books (+63%) cresce mais de 8 vezes mais rápido que o faturamento nominal total do mercado editorial (+7,7%), validando a aposta em recorrência e acesso institucional.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 flex flex-col">
+                    <h3 class="text-lg font-bold text-slate-800 mb-1">Hábitos de Consumo Digital (2026)</h3>
+                    <p class="text-xs text-slate-500 mb-4">Preferência de horário e formato na pesquisa Leitores Digitais 2026.</p>
+                    <div class="chart-container flex-grow">
+                        <canvas id="habitsChart"></canvas>
+                    </div>
+                    <p class="text-sm text-slate-600 mt-4 bg-cyan-50 p-3 rounded-lg">
+                        <strong>Insight:</strong> 44% leem e-books pela manhã ou antes de dormir. Como audiolivros ocuparam 9 das 10 primeiras posições no Skeelo 2026, combinar texto + faixas curtas de áudio eleva a retenção.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="publico" class="space-y-6">
+            <div class="border-l-4 border-cyan-500 pl-4">
+                <h2 class="text-2xl sm:text-3xl font-bold text-indigo-950">2. O Paradoxo do Público-Alvo e a Higiene Digital</h2>
+                <p class="text-slate-600 mt-2 max-w-4xl">
+                    O comprador de livros no Brasil é majoritariamente feminino (61%), com forte crescimento entre jovens adultos de 18 a 34 anos. As redes sociais são simultaneamente o principal motor de descoberta e uma fonte de ansiedade e comparação social — abrindo espaço para o discurso equilibrado de <em>higiene digital</em>.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6 flex flex-col">
+                    <h3 class="text-lg font-bold text-slate-800 mb-1">Fadiga Algorítmica e Bem-Estar (2026)</h3>
+                    <p class="text-xs text-slate-500 mb-4">Indicadores comportamentais no Brasil e na Geração Z (Exame / Macrotendências).</p>
+                    <div class="chart-container flex-grow">
+                        <canvas id="fatigueChart"></canvas>
+                    </div>
+                    <p class="text-sm text-slate-600 mt-4 bg-amber-50 p-3 rounded-lg">
+                        <strong>Insight:</strong> 82% dos brasileiros desejam passar mais tempo ao ar livre e 55% estão cansados de feeds algorítmicos repetitivos. Materiais imprimíveis ("figitais") respondem diretamente a essa demanda analógica.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 flex flex-col">
+                    <h3 class="text-lg font-bold text-slate-800 mb-1">Perfil do Comprador de Livros (Brasil)</h3>
+                    <p class="text-xs text-slate-500 mb-4">Participação por gênero no Panorama do Consumo de Livros 2025 (CBL/Nielsen).</p>
+                    <div class="chart-container flex-grow">
+                        <canvas id="genderChart"></canvas>
+                    </div>
+                    <p class="text-sm text-slate-600 mt-4 bg-indigo-50 p-3 rounded-lg">
+                        <strong>Insight:</strong> Mulheres representam 61% dos compradores (sendo 30% mulheres pretas e pardas, com destaque para a classe C). 56% dos consumidores compram via redes sociais, reforçando o paradoxo do canal.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="regulacao" class="space-y-6">
+            <div class="border-l-4 border-rose-500 pl-4">
+                <h2 class="text-2xl sm:text-3xl font-bold text-indigo-950">3. Catalisadores Regulatórios: Nova Demanda B2B e Escolar</h2>
+                <p class="text-slate-600 mt-2 max-w-4xl">
+                    Entre 2025 e 2026, três marcos legais no Brasil transformaram a saúde mental e a proteção digital em obrigações de governança para empresas e escolas — criando compradores institucionais muito mais rentáveis que o varejo isolado de PDFs.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl shadow-md p-6 border-l-4 border-indigo-700">
+                    <div class="text-2xl mb-2">&#127970;</div>
+                    <h3 class="font-bold text-lg text-indigo-900">NR-01 (Riscos Psicossociais)</h3>
+                    <p class="text-xs font-semibold text-indigo-600 mb-2">Em vigor desde 26 de maio de 2026</p>
+                    <p class="text-sm text-slate-600">
+                        Obriga empresas a mapear e controlar riscos psicossociais no PGR, incluindo hiperconectividade. Abre portas para pacotes B2B de psicoeducação para RH e SST.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 border-l-4 border-cyan-600">
+                    <div class="text-2xl mb-2">&#127979;</div>
+                    <h3 class="font-bold text-lg text-cyan-900">Lei nº 15.100/2025 (Escolas)</h3>
+                    <p class="text-xs font-semibold text-cyan-600 mb-2">1º ano avaliado em junho de 2026</p>
+                    <p class="text-sm text-slate-600">
+                        Restringe celulares não pedagógicos em escolas básicas. Gera forte demanda por guias práticos para famílias e cadernos de educação midiática e socioemocional.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 border-l-4 border-amber-500">
+                    <div class="text-2xl mb-2">&#128737;&#65039;</div>
+                    <h3 class="font-bold text-lg text-amber-900">ECA Digital (Lei nº 15.211/2025)</h3>
+                    <p class="text-xs font-semibold text-amber-600 mb-2">Em vigor desde 17 de março de 2026</p>
+                    <p class="text-sm text-slate-600">
+                        Exige proteção por padrão, verificação de idade e veda análise emocional para publicidade infantil (fiscalização ANPD). Estimula kits de letramento digital familiar.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6">
+                <h3 class="text-lg font-bold text-slate-800 mb-1">Demandas dos Gestores Escolares (1º ano da Lei nº 15.100/2025)</h3>
+                <p class="text-xs text-slate-500 mb-4">Pesquisa Nacional MEC (junho de 2026, 2.469 gestores respondentes).</p>
+                <div class="chart-container">
+                    <canvas id="schoolChart"></canvas>
+                </div>
+                <p class="text-sm text-slate-600 mt-4 bg-rose-50 p-3 rounded-lg">
+                    <strong>Insight:</strong> 67% das escolas pedem apoio das famílias e 61% demandam formação de professores em tecnologia e saúde mental — uma oportunidade direta para licenciamentos escolares.
+                </p>
+            </div>
+        </section>
+
+        <section id="precos" class="space-y-6">
+            <div class="border-l-4 border-amber-500 pl-4">
+                <h2 class="text-2xl sm:text-3xl font-bold text-indigo-950">4. Benchmarking de Preços e Comoditização</h2>
+                <p class="text-slate-600 mt-2 max-w-4xl">
+                    O mercado de infoprodutos B2C sofre com guerra de preços (e-books entre R$ 3,90 e R$ 47,90). A estratégia recomendada é usar formatos híbridos e subir a escada de valor para pacotes corporativos e trilhas licenciadas.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6">
+                <h3 class="text-lg font-bold text-slate-800 mb-1">Faixas de Preço Praticadas no Brasil (R$, 2025–2026)</h3>
+                <p class="text-xs text-slate-500 mb-4">Comparativo entre ticket mínimo e máximo (teto de referência) por categoria de oferta.</p>
+                <div class="chart-container" style="max-width: 720px; height: 340px;">
+                    <canvas id="pricingChart"></canvas>
+                </div>
+                <p class="text-sm text-slate-600 mt-4 bg-amber-50 p-3 rounded-lg">
+                    <strong>Insight:</strong> Enquanto o e-book isolado em marketplaces fica ancorado abaixo de R$ 48, soluções corporativas NR-01 e trilhas para educadores alcançam de R$ 89,40 até R$ 397,00 por usuário/licença.
+                </p>
+            </div>
+        </section>
+
+        <section id="estrategia" class="space-y-6">
+            <div class="border-l-4 border-emerald-500 pl-4">
+                <h2 class="text-2xl sm:text-3xl font-bold text-indigo-950">5. Arquitetura de Produto em 3 Camadas &amp; Compliance</h2>
+                <p class="text-slate-600 mt-2 max-w-4xl">
+                    Para escapar da saturação dos PDFs genéricos e atender às exigências éticas do CFP, CDC e LGPD, a recomendação é estruturar uma esteira híbrida ("figital") com autoridade científica verificável.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+                <div class="bg-white rounded-xl shadow-md p-6 border-t-4 border-emerald-500 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Nível 1 &bull; Entrada B2C</span>
+                        <h3 class="text-xl font-bold text-slate-800 mt-1 mb-3">Guia de Cauda Longa</h3>
+                        <p class="text-sm text-slate-600">
+                            E-book curto e acionável focado em uma dor específica (ex.: <em>higiene digital antes de dormir</em> ou <em>ansiedade de comparação</em>) para reduzir o atrito de compra.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-emerald-700">
+                        Objetivo: Aquisição e prova de autoridade
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 border-t-4 border-indigo-600 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Nível 2 &bull; Núcleo Comercial</span>
+                        <h3 class="text-xl font-bold text-slate-800 mt-1 mb-3">Kit Híbrido ("Figital")</h3>
+                        <p class="text-sm text-slate-600">
+                            E-book principal + caderno de exercícios imprimível em A4 (menos tela) + faixas curtas de áudio ou meditação guiada (consumo noturno).
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-indigo-700">
+                        Objetivo: Diferenciação e maior ticket médio
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 border-t-4 border-cyan-600 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-cyan-600">Nível 3 &bull; Escala B2B / B2B2C</span>
+                        <h3 class="text-xl font-bold text-slate-800 mt-1 mb-3">Licenciamento Institucional</h3>
+                        <p class="text-sm text-slate-600">
+                            Pacotes por volume para RH/SST (alinhados à NR-01 e Janeiro Branco/Setembro Amarelo) e escolas privadas (Lei nº 15.100/2025 e apoio às famílias).
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-cyan-700">
+                        Objetivo: Receita recorrente e alta margem
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-indigo-950 text-white rounded-xl shadow-md p-6 sm:p-8">
+                <h3 class="text-xl font-bold mb-4 text-amber-400">&#9878;&#65039; Checklist Obrigatório de Compliance &amp; Ética</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+                    <div class="bg-indigo-900/80 p-4 rounded-lg border border-indigo-700">
+                        <p class="font-bold text-cyan-300 mb-1">CFP (Psicologia)</p>
+                        <p class="text-slate-200">Identificar nome e CRP; proibir promessas de cura, preço como propaganda agressiva e depoimentos de pacientes.</p>
+                    </div>
+                    <div class="bg-indigo-900/80 p-4 rounded-lg border border-indigo-700">
+                        <p class="font-bold text-cyan-300 mb-1">CDC &amp; CONAR</p>
+                        <p class="text-slate-200">Aviso ostensivo de que o material é educativo e não substitui psicoterapia; sinalizar parcerias pagas com influenciadores.</p>
+                    </div>
+                    <div class="bg-indigo-900/80 p-4 rounded-lg border border-indigo-700">
+                        <p class="font-bold text-cyan-300 mb-1">LGPD &amp; ECA Digital</p>
+                        <p class="text-slate-200">Testes/diários digitais coletam dados sensíveis. Em contratos B2B, o RH só pode acessar métricas anonimizadas e agregadas.</p>
+                    </div>
+                    <div class="bg-indigo-900/80 p-4 rounded-lg border border-indigo-700">
+                        <p class="font-bold text-cyan-300 mb-1">Acolhimento (CVV)</p>
+                        <p class="text-slate-200">Incluir em todos os volumes a indicação visível e acessível de canais gratuitos de apoio emocional, como o CVV (188).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-8 px-4 text-center text-xs mt-10">
+        <div class="max-w-7xl mx-auto space-y-2">
+            <p class="font-semibold text-slate-300">Relatório de Tendências: E-Books sobre Ansiedade, Autoestima e Redes Sociais (2025–2026)</p>
+            <p>Fontes consolidadas: CBL/SNEL/Nielsen BookData, Skeelo, MEC, TST, Vittude, Exame, CNDL/SPC Brasil, CFP, LGPD e legislação federal.</p>
+        </div>
+    </footer>
+
+    <script>
+        function wrapLabel(label) {
+            if (typeof label !== 'string' || label.length <= 16) return label;
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + (currentLine ? ' ' : '') + word).length <= 16) {
+                    currentLine += (currentLine ? ' ' : '') + word;
+                } else {
+                    if (currentLine) lines.push(currentLine);
+                    currentLine = word;
+                }
+            }
+            if (currentLine) lines.push(currentLine);
+            return lines;
+        }
+
+        const commonTooltip = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        Chart.defaults.font.family = "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
+        Chart.defaults.color = '#475569';
+
+        new Chart(document.getElementById('growthChart'), {
+            type: 'bar',
+            data: {
+                labels: [
+                    wrapLabel('Assinaturas de E-books'),
+                    wrapLabel('Assinaturas Digitais (Geral)'),
+                    wrapLabel('Bibliotecas Digitais'),
+                    wrapLabel('Conteúdo Digital (Total)'),
+                    wrapLabel('Obras Gerais (Nominal)'),
+                    wrapLabel('Mercado Editorial (Nominal)')
+                ],
+                datasets: [{
+                    label: 'Crescimento Anual (%)',
+                    data: [63, 40, 24, 10, 8.7, 7.7],
+                    backgroundColor: ['#4338ca', '#6366f1', '#06b6d4', '#0ea5e9', '#f59e0b', '#94a3b8'],
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: commonTooltip
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: { callback: val => val + '%' }
+                    }
+                }
+            }
+        });
+
+        new Chart(document.getElementById('habitsChart'), {
+            type: 'bar',
+            data: {
+                labels: [
+                    wrapLabel('E-books: Manhã ou Antes de Dormir'),
+                    wrapLabel('Audiolivros: Manhã ou Antes de Dormir'),
+                    wrapLabel('Audiolivros no Top 10 Skeelo')
+                ],
+                datasets: [{
+                    label: 'Participação (%)',
+                    data: [44, 36, 90],
+                    backgroundColor: ['#06b6d4', '#0891b2', '#4338ca'],
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: commonTooltip
+                },
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        max: 100,
+                        ticks: { callback: val => val + '%' }
+                    }
+                }
+            }
+        });
+
+        new Chart(document.getElementById('fatigueChart'), {
+            type: 'bar',
+            data: {
+                labels: [
+                    wrapLabel('Desejam mais tempo ao ar livre (BR)'),
+                    wrapLabel('Cansados de algoritmos repetitivos'),
+                    wrapLabel('Geração Z busca conteúdo mais lento'),
+                    wrapLabel('Tentam reduzir tempo de tela'),
+                    wrapLabel('Declaram-se frequentemente solitários (BR)')
+                ],
+                datasets: [{
+                    label: '% dos Respondentes',
+                    data: [82, 55, 54, 50, 46],
+                    backgroundColor: ['#10b981', '#f59e0b', '#6366f1', '#06b6d4', '#f43f5e'],
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: commonTooltip
+                },
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        max: 100,
+                        ticks: { callback: val => val + '%' }
+                    }
+                }
+            }
+        });
+
+        new Chart(document.getElementById('genderChart'), {
+            type: 'doughnut',
+            data: {
+                labels: [
+                    wrapLabel('Mulheres Pretas e Pardas'),
+                    wrapLabel('Outras Mulheres'),
+                    wrapLabel('Homens')
+                ],
+                datasets: [{
+                    data: [30, 31, 39],
+                    backgroundColor: ['#4338ca', '#06b6d4', '#cbd5e1'],
+                    borderWidth: 2,
+                    borderColor: '#ffffff'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '58%',
+                plugins: {
+                    legend: { position: 'bottom' },
+                    tooltip: commonTooltip
+                }
+            }
+        });
+
+        new Chart(document.getElementById('schoolChart'), {
+            type: 'bar',
+            data: {
+                labels: [
+                    wrapLabel('Pedem mais apoio das famílias'),
+                    wrapLabel('Demandam formação docente (saúde mental)'),
+                    wrapLabel('Educação digital e midiática no currículo')
+                ],
+                datasets: [{
+                    label: '% dos Gestores Escolares',
+                    data: [67, 61, 49],
+                    backgroundColor: ['#f43f5e', '#4338ca', '#06b6d4'],
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: commonTooltip
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 100,
+                        ticks: { callback: val => val + '%' }
+                    }
+                }
+            }
+        });
+
+        new Chart(document.getElementById('pricingChart'), {
+            type: 'bar',
+            data: {
+                labels: [
+                    wrapLabel('Assinaturas (Kindle+/Audible)'),
+                    wrapLabel('E-books Low Ticket (Hotmart)'),
+                    wrapLabel('E-books Grandes Editoras'),
+                    wrapLabel('Pacotes B2B / NR-01 (por usuário)'),
+                    wrapLabel('Cursos Livres / Licenças')
+                ],
+                datasets: [
+                    {
+                        label: 'Piso (R$)',
+                        data: [19.90, 3.90, 39.90, 39.90, 230.85],
+                        backgroundColor: '#06b6d4',
+                        borderRadius: 4
+                    },
+                    {
+                        label: 'Teto (R$)',
+                        data: [24.90, 47.90, 52.90, 89.40, 397.00],
+                        backgroundColor: '#4338ca',
+                        borderRadius: 4
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { position: 'top' },
+                    tooltip: commonTooltip
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: { callback: val => 'R$ ' + val }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
